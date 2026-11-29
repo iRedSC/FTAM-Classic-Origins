@@ -29,27 +29,27 @@ MiningLaser.removeOre(<ore:oreAluminum>);
 MiningLaser.removeOre(<ore:oreArdite>);
 MiningLaser.removeOre(<ore:oreCobalt>);
 
-//Add ores to drill
-MiningLaser.addOre(<minecraft:iron_ingot>);
-MiningLaser.addOre(<minecraft:emerald>);
-MiningLaser.addOre(<minecraft:gold_ingot>);
-MiningLaser.addOre(<minecraft:diamond>);
-MiningLaser.addOre(<minecraft:dye:4>);
-MiningLaser.addOre(<minecraft:coal>);
-MiningLaser.addOre(<minecraft:glowstone_dust>);
-MiningLaser.addOre(<minecraft:quartz>);
-MiningLaser.addOre(<minecraft:redstone>);
-MiningLaser.addOre(<ThermalFoundation:material:64>);
-MiningLaser.addOre(<ThermalFoundation:material:65>);
-MiningLaser.addOre(<ThermalFoundation:material:66>);
-MiningLaser.addOre(<ThermalFoundation:material:67>);
-MiningLaser.addOre(<ThermalFoundation:material:68>);
-MiningLaser.addOre(<Mekanism:Ingot:1>);
-MiningLaser.addOre(<appliedenergistics2:item.ItemMultiMaterial:0>);
-MiningLaser.addOre(<appliedenergistics2:item.ItemMultiMaterial:1>);
-MiningLaser.addOre(<BigReactors:BRIngot:0>);
+//Add ores to drill: the ore blocks, which processing doubles; sky stone is a block already
+MiningLaser.addOre(<minecraft:iron_ore>);
+MiningLaser.addOre(<minecraft:emerald_ore>);
+MiningLaser.addOre(<minecraft:gold_ore>);
+MiningLaser.addOre(<minecraft:diamond_ore>);
+MiningLaser.addOre(<minecraft:lapis_ore>);
+MiningLaser.addOre(<minecraft:coal_ore>);
+MiningLaser.addOre(<minecraft:glowstone>);
+MiningLaser.addOre(<minecraft:quartz_ore>);
+MiningLaser.addOre(<minecraft:redstone_ore>);
+MiningLaser.addOre(<ThermalFoundation:Ore:0>);
+MiningLaser.addOre(<ThermalFoundation:Ore:1>);
+MiningLaser.addOre(<ThermalFoundation:Ore:2>);
+MiningLaser.addOre(<ThermalFoundation:Ore:3>);
+MiningLaser.addOre(<ThermalFoundation:Ore:4>);
+MiningLaser.addOre(<Mekanism:OreBlock:0>);
+MiningLaser.addOre(<appliedenergistics2:tile.OreQuartz>);
+MiningLaser.addOre(<appliedenergistics2:tile.OreQuartzCharged>);
+MiningLaser.addOre(<BigReactors:YelloriteOre>);
 MiningLaser.addOre(<appliedenergistics2:tile.BlockSkyStone>);
-MiningLaser.addOre(<ThermalFoundation:material:69>);
+MiningLaser.addOre(<ThermalFoundation:Ore:5>);
 
 //Remove old focusses
 MiningLaser.removePreferredOre(0, <NetherOres:tile.netherores.ore.1:13>);
@@ -120,32 +120,32 @@ MiningLaser.removePreferredOre(15, <minecraft:coal_ore>);
 MiningLaser.removePreferredOre(15, <NetherOres:tile.netherores.ore.0>);
 
 //Add new items into focusses
-MiningLaser.addPreferredOre(0, <minecraft:quartz>);
+MiningLaser.addPreferredOre(0, <minecraft:quartz_ore>);
 
-MiningLaser.addPreferredOre(1, <ThermalFoundation:material:64>);
+MiningLaser.addPreferredOre(1, <ThermalFoundation:Ore:0>);
 
-MiningLaser.addPreferredOre(3, <minecraft:diamond>);
-MiningLaser.addPreferredOre(3, <Mekanism:Ingot:1>);
-MiningLaser.addPreferredOre(3, <ThermalFoundation:material:66>);
+MiningLaser.addPreferredOre(3, <minecraft:diamond_ore>);
+MiningLaser.addPreferredOre(3, <Mekanism:OreBlock:0>);
+MiningLaser.addPreferredOre(3, <ThermalFoundation:Ore:2>);
 
-MiningLaser.addPreferredOre(4, <minecraft:glowstone_dust>);
-MiningLaser.addPreferredOre(4, <minecraft:gold_ingot>);
-MiningLaser.addPreferredOre(4, <BigReactors:BRIngot:0>);
-MiningLaser.addPreferredOre(4, <ThermalFoundation:material:68>);
+MiningLaser.addPreferredOre(4, <minecraft:glowstone>);
+MiningLaser.addPreferredOre(4, <minecraft:gold_ore>);
+MiningLaser.addPreferredOre(4, <BigReactors:YelloriteOre>);
+MiningLaser.addPreferredOre(4, <ThermalFoundation:Ore:4>);
 
-MiningLaser.addPreferredOre(5, <minecraft:emerald>);
+MiningLaser.addPreferredOre(5, <minecraft:emerald_ore>);
 
-MiningLaser.addPreferredOre(8, <ThermalFoundation:material:65>);
+MiningLaser.addPreferredOre(8, <ThermalFoundation:Ore:1>);
 
-MiningLaser.addPreferredOre(9, <appliedenergistics2:item.ItemMultiMaterial:0>);
-MiningLaser.addPreferredOre(9, <appliedenergistics2:item.ItemMultiMaterial:1>);
+MiningLaser.addPreferredOre(9, <appliedenergistics2:tile.OreQuartz>);
+MiningLaser.addPreferredOre(9, <appliedenergistics2:tile.OreQuartzCharged>);
 
-MiningLaser.addPreferredOre(10, <ThermalFoundation:material:67>);
+MiningLaser.addPreferredOre(10, <ThermalFoundation:Ore:3>);
 
-MiningLaser.addPreferredOre(11, <minecraft:dye:4>);
+MiningLaser.addPreferredOre(11, <minecraft:lapis_ore>);
 
-MiningLaser.addPreferredOre(12, <minecraft:iron_ingot>);
+MiningLaser.addPreferredOre(12, <minecraft:iron_ore>);
 
-MiningLaser.addPreferredOre(14, <minecraft:redstone>);
+MiningLaser.addPreferredOre(14, <minecraft:redstone_ore>);
 
-MiningLaser.addPreferredOre(15, <minecraft:coal>);
+MiningLaser.addPreferredOre(15, <minecraft:coal_ore>);
