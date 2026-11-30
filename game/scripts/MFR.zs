@@ -6,120 +6,40 @@ Harvester.addHarvestable(<BiomesOPlenty:flowers:*>,"tree");
 
 //Drills
 
-//Remove ores from drill
-MiningLaser.removeOre(<minecraft:emerald_ore>);
-MiningLaser.removeOre(<minecraft:diamond_ore>);
-MiningLaser.removeOre(<minecraft:gold_ore>);
-MiningLaser.removeOre(<minecraft:iron_ore>);
-MiningLaser.removeOre(<minecraft:redstone_ore>);
-MiningLaser.removeOre(<minecraft:coal_ore>);
-MiningLaser.removeOre(<minecraft:lapis_ore>);
-MiningLaser.removeOre(<minecraft:glowstone>);
-MiningLaser.removeOre(<minecraft:quartz_ore>);
-MiningLaser.removeOre(<denseores:block0:*>);
-MiningLaser.removeOre(<NetherOres:tile.netherores.ore.0:*>);
-MiningLaser.removeOre(<NetherOres:tile.netherores.ore.1:*>);
-MiningLaser.removeOre(<ThermalFoundation:Ore:*>);
-MiningLaser.removeOre(<Mekanism:OreBlock:*>);
-MiningLaser.removeOre(<BiomesOPlenty:gemOre:*>);
-MiningLaser.removeOre(<BigReactors:YelloriteOre>);
-MiningLaser.removeOre(<appliedenergistics2:tile.OreQuartz>);
-MiningLaser.removeOre(<roadstuff:bitumenOre>);
-MiningLaser.removeOre(<ore:oreAluminum>);
-MiningLaser.removeOre(<ore:oreArdite>);
-MiningLaser.removeOre(<ore:oreCobalt>);
+//Start from an empty drill: MFR fills it from the ore dictionary at weights up to 175,
+//so anything not cleared here (like Mekanism's Raw Osmium, which is oreOsmium) drowns out this list
+MiningLaser.removeOre(<*>);
+for color in 0 .. 16 {
+    //a lens MFR gave no ores has no list, and clearing it would throw and stop this script; adding one makes the list
+    MiningLaser.addPreferredOre(color, <minecraft:stone>);
+    MiningLaser.removePreferredOre(color, <*>);
+}
 
-//Add ores to drill: the ore blocks, which processing doubles; sky stone is a block already
-MiningLaser.addOre(<minecraft:iron_ore>);
-MiningLaser.addOre(<minecraft:emerald_ore>);
-MiningLaser.addOre(<minecraft:gold_ore>);
-MiningLaser.addOre(<minecraft:diamond_ore>);
-MiningLaser.addOre(<minecraft:lapis_ore>);
-MiningLaser.addOre(<minecraft:coal_ore>);
-MiningLaser.addOre(<minecraft:glowstone>);
-MiningLaser.addOre(<minecraft:quartz_ore>);
-MiningLaser.addOre(<minecraft:redstone_ore>);
-MiningLaser.addOre(<ThermalFoundation:Ore:0>);
-MiningLaser.addOre(<ThermalFoundation:Ore:1>);
-MiningLaser.addOre(<ThermalFoundation:Ore:2>);
-MiningLaser.addOre(<ThermalFoundation:Ore:3>);
-MiningLaser.addOre(<ThermalFoundation:Ore:4>);
-MiningLaser.addOre(<Mekanism:OreBlock:0>);
-MiningLaser.addOre(<appliedenergistics2:tile.OreQuartz>);
-MiningLaser.addOre(<appliedenergistics2:tile.OreQuartzCharged>);
-MiningLaser.addOre(<BigReactors:YelloriteOre>);
-MiningLaser.addOre(<appliedenergistics2:tile.BlockSkyStone>);
-MiningLaser.addOre(<ThermalFoundation:Ore:5>);
+//Ores the drill mines, as ore blocks, which processing multiplies; sky stone is a block already.
+//.weight(n) is MFR's weight n; "% n" would be n/100 and round down to 0.
+//Weights follow MFR's own defaults, so common ores come up often and gems rarely.
+MiningLaser.addOre(<minecraft:coal_ore>.weight(175));
+MiningLaser.addOre(<minecraft:iron_ore>.weight(150));
+MiningLaser.addOre(<minecraft:redstone_ore>.weight(100));
+MiningLaser.addOre(<ThermalFoundation:Ore:0>.weight(90));                   //copper
+MiningLaser.addOre(<ThermalFoundation:Ore:1>.weight(85));                   //tin
+MiningLaser.addOre(<minecraft:glowstone>.weight(80));
+MiningLaser.addOre(<minecraft:lapis_ore>.weight(80));
+MiningLaser.addOre(<minecraft:gold_ore>.weight(70));
+MiningLaser.addOre(<minecraft:quartz_ore>.weight(70));
+MiningLaser.addOre(<ThermalFoundation:Ore:3>.weight(60));                   //lead
+MiningLaser.addOre(<minecraft:diamond_ore>.weight(55));
+MiningLaser.addOre(<Mekanism:OreBlock:0>.weight(50));                       //osmium
+MiningLaser.addOre(<appliedenergistics2:tile.OreQuartz>.weight(50));
+MiningLaser.addOre(<ThermalFoundation:Ore:4>.weight(40));                   //nickel
+MiningLaser.addOre(<minecraft:emerald_ore>.weight(35));
+MiningLaser.addOre(<ThermalFoundation:Ore:2>.weight(30));                   //silver
+MiningLaser.addOre(<appliedenergistics2:tile.BlockSkyStone>.weight(30));
+MiningLaser.addOre(<appliedenergistics2:tile.OreQuartzCharged>.weight(15));
+MiningLaser.addOre(<ThermalFoundation:Ore:5>.weight(15));                   //platinum
+MiningLaser.addOre(<BigReactors:YelloriteOre>.weight(10));
 
-//Remove old focusses
-MiningLaser.removePreferredOre(0, <NetherOres:tile.netherores.ore.1:13>);
-MiningLaser.removePreferredOre(0, <minecraft:quartz_ore>);
-MiningLaser.removePreferredOre(0, <NetherOres:tile.netherores.ore.1:14>);
-
-MiningLaser.removePreferredOre(1, <ThermalFoundation:Ore>);
-MiningLaser.removePreferredOre(1, <NetherOres:tile.netherores.ore.0:6>);
-MiningLaser.removePreferredOre(1, <BiomesOPlenty:gemOre:14>);
-MiningLaser.removePreferredOre(1, <NetherOres:tile.netherores.ore.1:11>);
-MiningLaser.removePreferredOre(1, <minecraft:iron_ingot>);
-
-MiningLaser.removePreferredOre(3, <minecraft:diamond_ore>);
-MiningLaser.removePreferredOre(3, <NetherOres:tile.netherores.ore.0:1>);
-MiningLaser.removePreferredOre(3, <Mekanism:OreBlock>);
-MiningLaser.removePreferredOre(3, <NetherOres:tile.netherores.ore.1:4>);
-MiningLaser.removePreferredOre(3, <ThermalFoundation:Ore:5>);
-MiningLaser.removePreferredOre(3, <NetherOres:tile.netherores.ore.1>);
-
-MiningLaser.removePreferredOre(4, <minecraft:glowstone>);
-MiningLaser.removePreferredOre(4, <minecraft:gold_ore>);
-MiningLaser.removePreferredOre(4, <NetherOres:tile.netherores.ore.0:2>);
-MiningLaser.removePreferredOre(4, <NetherOres:tile.netherores.ore.1:5>);
-MiningLaser.removePreferredOre(4, <BigReactors:YelloriteOre>);
-
-MiningLaser.removePreferredOre(5, <minecraft:emerald_ore>);
-MiningLaser.removePreferredOre(5, <NetherOres:tile.netherores.ore.0:8>);
-MiningLaser.removePreferredOre(5, <NetherOres:tile.netherores.ore.0:11>);
-
-MiningLaser.removePreferredOre(6, <roadstuff:bitumenOre>);
-
-MiningLaser.removePreferredOre(7, <NetherOres:tile.netherores.ore.1:2>);
-MiningLaser.removePreferredOre(7, <ThermalFoundation:Ore:2>);
-MiningLaser.removePreferredOre(7, <NetherOres:tile.netherores.ore.0:9>);
-
-MiningLaser.removePreferredOre(8, <ThermalFoundation:Ore:1>);
-MiningLaser.removePreferredOre(8, <NetherOres:tile.netherores.ore.0:7>);
-MiningLaser.removePreferredOre(8, <ThermalFoundation:Ore:4>);
-MiningLaser.removePreferredOre(8, <NetherOres:tile.netherores.ore.1:1>);
-
-MiningLaser.removePreferredOre(9, <appliedenergistics2:tile.OreQuartz>);
-MiningLaser.removePreferredOre(9, <BiomesOPlenty:gemOre:10>);
-
-MiningLaser.removePreferredOre(10, <ThermalFoundation:Ore:3>);
-MiningLaser.removePreferredOre(10, <NetherOres:tile.netherores.ore.0:10>);
-MiningLaser.removePreferredOre(10, <BiomesOPlenty:gemOre:8>);
-
-MiningLaser.removePreferredOre(11, <minecraft:lapis_ore>);
-MiningLaser.removePreferredOre(11, <NetherOres:tile.netherores.ore.0:4>);
-MiningLaser.removePreferredOre(11, <ThermalFoundation:Ore:6>);
-MiningLaser.removePreferredOre(11, <NetherOres:tile.netherores.ore.1:7>);
-MiningLaser.removePreferredOre(11, <BiomesOPlenty:gemOre:12>);
-MiningLaser.removePreferredOre(11, <NetherOres:tile.netherores.ore.0:15>);
-
-MiningLaser.removePreferredOre(12, <minecraft:iron_ore>);
-MiningLaser.removePreferredOre(12, <NetherOres:tile.netherores.ore.0:3>);
-MiningLaser.removePreferredOre(12, <BiomesOPlenty:gemOre:6>);
-
-MiningLaser.removePreferredOre(13, <BiomesOPlenty:gemOre:4>);
-MiningLaser.removePreferredOre(13, <NetherOres:tile.netherores.ore.0:14>);
-
-MiningLaser.removePreferredOre(14, <minecraft:redstone_ore>);
-MiningLaser.removePreferredOre(14, <NetherOres:tile.netherores.ore.0:5>);
-MiningLaser.removePreferredOre(14, <BiomesOPlenty:gemOre:2>);
-MiningLaser.removePreferredOre(14, <NetherOres:tile.netherores.ore.0:13>);
-
-MiningLaser.removePreferredOre(15, <minecraft:coal_ore>);
-MiningLaser.removePreferredOre(15, <NetherOres:tile.netherores.ore.0>);
-
-//Add new items into focusses
+//Lenses: each one boosts the ores it names
 MiningLaser.addPreferredOre(0, <minecraft:quartz_ore>);
 
 MiningLaser.addPreferredOre(1, <ThermalFoundation:Ore:0>);
