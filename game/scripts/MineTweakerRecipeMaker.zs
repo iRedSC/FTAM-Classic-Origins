@@ -33,7 +33,6 @@ recipes.remove(<GardenStuff:wrought_iron_ingot>);
 recipes.remove(<betterbuilderswands:wandUnbreakable:12>);
 recipes.remove(<MineFactoryReloaded:machine.2:1>);
 recipes.remove(<EnderIO:blockTransceiver>);
-recipes.remove(<openmodularturrets:baseTierOneBlock>);
 recipes.remove(<ExtraUtilities:peaceful_table_top>);
 recipes.remove(<GardenStuff:metal_block>);
 recipes.remove(<Aroma1997sDimension:portalIgniter>);
@@ -87,15 +86,6 @@ recipes.remove(<EnderIO:blockCapBank:2>);
 recipes.remove(<EnderIO:blockCapBank:3>);
 recipes.remove(<EnderIO:blockPoweredSpawner>);
 recipes.remove(<EnderIO:blockPainter>);
-recipes.remove(<openmodularturrets:rocketTurret>);
-recipes.remove(<openmodularturrets:relativisticTurret>);
-recipes.remove(<openmodularturrets:relativisticTurret>);
-recipes.remove(<openmodularturrets:railGunTurret>);
-recipes.remove(<openmodularturrets:laserTurret>);
-recipes.remove(<openmodularturrets:grenadeTurret>);
-recipes.remove(<openmodularturrets:baseTierTwoBlock>);
-recipes.remove(<openmodularturrets:baseTierThreeBlock>);
-recipes.remove(<openmodularturrets:baseTierFourBlock>);
 recipes.remove(<MineFactoryReloaded:fertilizer>);
 recipes.remove(<psychedelicraft:cocaine_powder>);
 recipes.remove(<DragonsRadioMod:Radio>);
@@ -144,7 +134,6 @@ recipes.removeShaped(<ExtraUtilities:angelBlock>, [[<openmodularturrets:hardWall
 //#MARKER ADD SHAPED
 recipes.addShaped(<Mekanism:ObsidianTNT>, [[<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>], [<Mekanism:CompressedObsidian>, <minecraft:tnt>, <Mekanism:CompressedObsidian>], [<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>]]);
 recipes.addShaped(<Mekanism:Jetpack>, [[<contenttweaker:Chemicals>, <Mekanism:FactoryInstaller:3>, <contenttweaker:Chemicals>], [<Mekanism:MachineBlock:12>, <contenttweaker:CarBattery>, <Mekanism:MachineBlock:12>], [<Mekanism:MachineBlock2:13>, <Mekanism:MachineBlock2:12>, <Mekanism:MachineBlock2:13>]]);
-recipes.addShaped(<openmodularturrets:hardWallTierFour> * 5, [[<openmodularturrets:hardWallTierThree>, <ExtraUtilities:decorativeBlock1:1>, <openmodularturrets:hardWallTierThree>], [<ExtraUtilities:decorativeBlock1:1>, <openmodularturrets:hardWallTierThree>, <ExtraUtilities:decorativeBlock1:1>], [<openmodularturrets:hardWallTierThree>, <ExtraUtilities:decorativeBlock1:1>, <openmodularturrets:hardWallTierThree>]]);
 recipes.addShaped(<BigReactors:BRMetalBlock:4>, [[<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>], [<ore:blockEnderium>, <ore:itemNetherStar>, <ore:blockEnderium>], [<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>]]);
 recipes.addShaped(<contenttweaker:Military_Radio_on>, [[<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:lcd_display>, <appliedenergistics2:item.ItemMultiMaterial:48>], [<contenttweaker:chip>, <contenttweaker:Military_Radio>, <contenttweaker:chip>], [<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:logic_element>, <appliedenergistics2:item.ItemMultiMaterial:48>]]);
 recipes.addShaped(<militarybasedecor:camouflage>, [[<minecraft:leaves>, <minecraft:vine>, <minecraft:leaves>], [<minecraft:vine>, <minecraft:tallgrass:1>, <minecraft:vine>], [<minecraft:leaves>, <minecraft:vine>, <minecraft:leaves>]]);
@@ -158,9 +147,6 @@ recipes.addShaped(<customnpcs:npcHammer>, [[<ore:blockDarkSteel>, <EnderIO:block
 recipes.addShaped(<ExtraUtilities:magnumTorch>, [[<minecraft:skull>, <ExtraUtilities:chandelier>, <minecraft:skull:2>], [<ExtraUtilities:chandelier>, <ore:logWood>, <ExtraUtilities:chandelier>], [<ExtraUtilities:chandelier>, <ore:logWood>, <ExtraUtilities:chandelier>]]);
 recipes.addShaped(<contenttweaker:cloth>, [[<minecraft:string>, <ore:materialCloth>, <minecraft:string>], [<ore:materialCloth>, <ore:itemBinderComposite>, <ore:materialCloth>], [<minecraft:string>, <ore:materialCloth>, <minecraft:string>]]);
 recipes.addShaped(<contenttweaker:logic_element>, [[<MineFactoryReloaded:plastic.sheet>, <contenttweaker:lcd_display>, <MineFactoryReloaded:plastic.sheet>], [<MineFactoryReloaded:plastic.sheet>, <minecraft:redstone>, <MineFactoryReloaded:plastic.sheet>], [<MineFactoryReloaded:plastic.sheet>, <contenttweaker:chip>, <MineFactoryReloaded:plastic.sheet>]]);
-recipes.addShaped(<openmodularturrets:baseTierFourBlock>, [[<EnderIO:blockReinforcedObsidian>, <ThermalExpansion:Frame:10>, <EnderIO:blockReinforcedObsidian>], [<openmodularturrets:ioBus>, <openmodularturrets:sensorTierFiveItem>, <openmodularturrets:ioBus>], [<EnderIO:blockReinforcedObsidian>, <EnderIO:itemBasicCapacitor:2>, <EnderIO:blockReinforcedObsidian>]]);
-recipes.addShaped(<openmodularturrets:baseTierThreeBlock>, [[<ore:gemDiamond>, <openmodularturrets:sensorTierFourItem>, <ore:gemDiamond>], [<openmodularturrets:ioBus>, <ThermalExpansion:Frame:8>, <openmodularturrets:ioBus>], [<ore:gemDiamond>, <EnderIO:itemBasicCapacitor:2>, <ore:gemDiamond>]]);
-recipes.addShaped(<openmodularturrets:baseTierTwoBlock>, [[<ore:ingotElectrum>, <ThermalExpansion:Frame:6>, <ore:ingotElectrum>], [<openmodularturrets:ioBus>, <openmodularturrets:sensorTierThreeItem>, <openmodularturrets:ioBus>], [<ore:ingotElectrum>, <EnderIO:itemBasicCapacitor:1>, <ore:ingotElectrum>]]);
 recipes.addShaped(<betterbuilderswands:wandUnbreakable:6>, [[<betterbuilderswands:wandUnbreakable:5>.onlyDamageBetween(5, 5), <betterbuilderswands:wandUnbreakable:5>.onlyDamageBetween(5, 5)]]);
 recipes.addShaped(<betterbuilderswands:wandUnbreakable:5>, [[<betterbuilderswands:wandUnbreakable:4>.onlyDamageBetween(4, 4), <betterbuilderswands:wandUnbreakable:4>.onlyDamageBetween(4, 4)]]);
 recipes.addShaped(<betterbuilderswands:wandUnbreakable:4>, [[null, <ore:itemNetherStar>], [<ExtraUtilities:builderswand>, null]]);
@@ -170,8 +156,6 @@ recipes.addShaped(<MineFactoryReloaded:machine.2:1>, [[<ore:blockPlastic>, <cont
 recipes.addShaped(<EnderIO:blockTransceiver>, [[<ore:ingotElectricalSteel>, <EnderIO:itemFrankenSkull:3>, <ore:ingotElectricalSteel>], [<ore:blockGlassHardened>, <ore:itemPulsatingCrystal>, <ore:blockGlassHardened>], [<EnderIO:itemAlloy>, <EnderIO:itemBasicCapacitor:2>, <ore:ingotElectricalSteel>]]);
 recipes.addShaped(<contenttweaker:cig_pack>, [[<ore:consumableCigarette>, <ore:consumableCigarette>, <ore:consumableCigarette>], [<ore:consumableCigarette>, <ore:consumableCigarette>, <ore:consumableCigarette>], [<ore:consumableCigarette>, <ore:consumableCigarette>, <ore:consumableCigarette>]]);
 recipes.addShaped(<contenttweaker:paper_stack>, [[<minecraft:paper>, <minecraft:paper>, <minecraft:paper>], [<minecraft:paper>, <minecraft:paper>, <minecraft:paper>]]);
-recipes.addShaped(<openmodularturrets:baseTierOneBlock>, [[<ore:ingotElectricalSteel>, <ThermalExpansion:capacitor:2>, <ore:ingotElectricalSteel>], [<openmodularturrets:ioBus>, <openmodularturrets:sensorTierTwoItem>, <openmodularturrets:ioBus>], [<ore:ingotElectricalSteel>, <EnderIO:itemBasicCapacitor>, <ore:ingotElectricalSteel>]]);
-recipes.addShaped(<openmodularturrets:hardWallTierFive> * 8, [[<openmodularturrets:hardWallTierFour>, <openmodularturrets:hardWallTierFour>, <openmodularturrets:hardWallTierFour>], [<openmodularturrets:hardWallTierFour>, <ore:ingotIron>, <openmodularturrets:hardWallTierFour>], [<openmodularturrets:hardWallTierFour>, <openmodularturrets:hardWallTierFour>, <openmodularturrets:hardWallTierFour>]]);
 recipes.addShaped(<customnpcs:npcMana>, [[<ore:dustRedstone>, <minecraft:gunpowder>, <ore:dustGlowstone>], [<minecraft:sugar>, <ore:dustDiamond>, <minecraft:sugar>], [<ore:dustGlowstone>, <minecraft:gunpowder>, <ore:dustRedstone>]]);
 // Fully fermented Psychedelicraft drinks in a full wooden mug, any age.
 val beer = <psychedelicraft:woodenMug>.withTag({Fluid: {FluidName: "psc_wheat_hop", Amount: 500, Tag: {fermentation: 2}}}).onlyWithTag({Fluid: {FluidName: "psc_wheat_hop", Amount: 500, Tag: {fermentation: 2}}});
@@ -187,9 +171,6 @@ recipes.addShapeless(<minecraft:heavy_weighted_pressure_plate>, [<ore:ingotIron>
 recipes.addShaped(<MineFactoryReloaded:machine.0:2>, [[<MineFactoryReloaded:plastic.sheet>, <minecraft:shears>, <MineFactoryReloaded:plastic.sheet>], [<minecraft:iron_axe>, <ThermalExpansion:Frame:3>, <minecraft:iron_axe>], [<ore:gearEnderium>, <contenttweaker:chip>, <ore:gearEnderium>]]);
 recipes.addShaped(<ThermalFoundation:tool.sickleWood>, [[null, <ore:plankWood>, null], [null, null, <ore:plankWood>], [<ore:stickWood>, <ore:plankWood>, null]]);
 recipes.addShaped(<militarybasedecor:rebar> * 2, [[<ore:ingotIron>, <ore:ingotIron>]]);
-recipes.addShaped(<openmodularturrets:hardWallTierThree> * 5, [[<openmodularturrets:hardWallTierTwo>, <EnderIO:itemAlloyEndergy>, <openmodularturrets:hardWallTierTwo>], [<EnderIO:itemAlloyEndergy>, <openmodularturrets:hardWallTierTwo>, <EnderIO:itemAlloyEndergy>], [<openmodularturrets:hardWallTierTwo>, <EnderIO:itemAlloyEndergy>, <openmodularturrets:hardWallTierTwo>]]);
-recipes.addShaped(<openmodularturrets:hardWallTierTwo> * 5, [[<openmodularturrets:hardWallTierOne>, <ore:blockGraphite>, <openmodularturrets:hardWallTierOne>], [<ore:blockGraphite>, <openmodularturrets:hardWallTierOne>, <ore:blockGraphite>], [<openmodularturrets:hardWallTierOne>, <ore:blockGraphite>, <openmodularturrets:hardWallTierOne>]]);
-recipes.addShaped(<openmodularturrets:hardWallTierOne> * 5, [[<BiomesOPlenty:misc>, <minecraft:stonebrick>, <BiomesOPlenty:misc>], [<minecraft:stonebrick>, <BiomesOPlenty:misc>, <minecraft:stonebrick>], [<BiomesOPlenty:misc>, <minecraft:stonebrick>, <BiomesOPlenty:misc>]]);
 recipes.addShaped(<militarybasedecor:reinforced_iron>, [[<militarybasedecor:rebar>, <ore:plateIron>, <militarybasedecor:rebar>], [<ore:plateIron>, <militarybasedecor:metal_casing>, <ore:plateIron>], [<militarybasedecor:rebar>, <ore:plateIron>, <militarybasedecor:rebar>]]);
 recipes.addShaped(<militarybasedecor:reinforced_stonebrick>, [[<militarybasedecor:rebar>, <minecraft:stonebrick>, <militarybasedecor:rebar>], [<minecraft:stonebrick>, <militarybasedecor:metal_casing>, <minecraft:stonebrick>], [<militarybasedecor:rebar>, <minecraft:stonebrick>, <militarybasedecor:rebar>]]);
 recipes.addShaped(<militarybasedecor:metal_casing>, [[<militarybasedecor:rebar>, null, <militarybasedecor:rebar>], [null, <militarybasedecor:rebar>, null], [<militarybasedecor:rebar>, null, <militarybasedecor:rebar>]]);

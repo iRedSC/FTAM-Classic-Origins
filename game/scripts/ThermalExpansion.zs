@@ -32,3 +32,10 @@ mods.thermalexpansion.Smelter.addRecipe(1000, <contenttweaker:clayandgravel> * 1
 mods.thermalexpansion.Furnace.removeRecipe(<roadstuff:itemBitumen>);
 // Sky Stone without meteors: Obsidian + Ender Pearl in the Induction Smelter.
 mods.thermalexpansion.Smelter.addRecipe(4000, <minecraft:obsidian>, <minecraft:ender_pearl>, <appliedenergistics2:tile.BlockSkyStone> * 4);
+
+// Hardened walls: 32 of the tier below (stone bricks for tier 1) and 5 of the upgrade material make 32 of the next tier.
+mods.thermalexpansion.Smelter.addRecipe(6400, <minecraft:stonebrick> * 32, <BiomesOPlenty:misc> * 5, <openmodularturrets:hardWallTierOne> * 32);
+mods.thermalexpansion.Smelter.addRecipe(6400, <openmodularturrets:hardWallTierOne> * 32, <BigReactors:BRMetalBlock:2> * 5, <openmodularturrets:hardWallTierTwo> * 32);
+mods.thermalexpansion.Smelter.addRecipe(6400, <openmodularturrets:hardWallTierTwo> * 32, <EnderIO:itemAlloyEndergy> * 5, <openmodularturrets:hardWallTierThree> * 32);
+mods.thermalexpansion.Smelter.addRecipe(6400, <openmodularturrets:hardWallTierThree> * 32, <ExtraUtilities:decorativeBlock1:1> * 5, <openmodularturrets:hardWallTierFour> * 32);
+mods.thermalexpansion.Smelter.addRecipe(6400, <openmodularturrets:hardWallTierFour> * 32, <minecraft:iron_ingot> * 5, <openmodularturrets:hardWallTierFive> * 32);
