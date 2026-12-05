@@ -58,6 +58,8 @@ On a Pterodactyl panel, import the egg in [`pterodactyl/`](pterodactyl/README.md
 
 Remove it only alongside a CraftTweaker that covers both.
 
+`game/falsepattern/` holds the JvmDowngrader library gtnhlib needs on Java 8, with its checksum. FalsePatternLib would otherwise download it from maven.wagyourtail.xyz, whose Cloudflare answers every Java 8 request with 403, so a fresh install crashes at startup. When gtnhlib changes, check the version in its `META-INF/gtnhlib_deps8.json` still matches the file here.
+
 One jar is patched in place, by rewriting one string in its class files:
 
 - `mods/shared/ThermalTinkering-1.7.10-1.2.1-gtnhmantle.jar` requires any `Mantle` instead of `Mantle@[1.7.10-0.3.2,)`. GTNH's Mantle is versioned `0.5.4`, which FML sorts below that, so the original refuses to load.
