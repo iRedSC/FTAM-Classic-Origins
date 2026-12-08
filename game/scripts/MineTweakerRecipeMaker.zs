@@ -90,7 +90,6 @@ recipes.remove(<MineFactoryReloaded:fertilizer>);
 recipes.remove(<psychedelicraft:cocaine_powder>);
 recipes.remove(<DragonsRadioMod:Radio>);
 recipes.remove(<MineFactoryReloaded:machine.2>);
-recipes.remove(<ThermalDynamics:ThermalDynamics_0:7>);
 recipes.remove(<militarybasedecor:icbm_concrete_reinforced>);
 recipes.remove(<Mekanism:Jetpack>);
 recipes.remove(<psychedelicraft:cocaine_powder>);
