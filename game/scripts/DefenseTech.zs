@@ -10,3 +10,10 @@
 // come from is in their tooltips, sent by forge-1.7.10-mods's Lore plugin (lore.json).
 recipes.remove(<DefenseTech:missile:*>);
 recipes.remove(<DefenseTech:grenade:*>);
+
+// DefenseTech's own cruise launcher recipe asks for machine:8, which doesn't exist, so it never crafts.
+// This is the same recipe without that slot.
+recipes.remove(<DefenseTech:machine:5>);
+recipes.addShaped(<DefenseTech:machine:5>, [
+    [null, <DefenseTech:machine:2>, null],
+    [<ore:alloyAdvanced>, <ore:alloyAdvanced>, <ore:alloyAdvanced>]]);
