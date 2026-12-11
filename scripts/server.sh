@@ -255,6 +255,32 @@ sync_bans() {
     echo "Bans: $(grep -c '"item"' "$SERVER/config/ItemBlacklist.json") items from banned-*.zs"
 }
 
+sync_live_configs() {
+    # The live server's own configs (market, crates, admin...) aren't in this public repo. forge-1.7.10-mods'
+    # ./release prod stages them on the server through LiveMcp, signed, in plugins/LiveMcp/staged/<release>/, laid out
+    # as the server folder, and names that release and the set's sha256 in live-configs.txt. Each file replaces the
+    # server's copy on every start, since the forge repo is where they're edited. A server without the set (any but
+    # live, or one LiveMcp couldn't stage to) keeps its own.
+    [ -f "$REPO/live-configs.txt" ] || return 0
+    local tag sum dir file count=0
+    read -r tag sum < "$REPO/live-configs.txt"
+    dir="$SERVER/plugins/LiveMcp/staged/$tag"
+    [ -d "$SERVER/plugins/LiveMcp" ] || return 0
+    if [ ! -f "$dir/.sha256" ] || [ "$(tr -d '[:space:]' < "$dir/.sha256")" != "$sum" ]; then
+        printf '\033[31m%s\033[0m\n' "Server configs: the set for $tag isn't staged on this server, so its configs stay as they are." >&2
+        return 0
+    fi
+    while IFS= read -r -d '' file; do
+        [ "$file" = .sha256 ] && continue
+        cmp -s "$dir/$file" "$SERVER/$file" && continue
+        mkdir -p "$SERVER/$(dirname "$file")"
+        cp "$dir/$file" "$SERVER/$file"
+        printf '\033[36m  ~ %s\033[0m\n' "$file"
+        count=$((count + 1))
+    done < <(cd "$dir" && find . -type f -printf '%P\0')
+    echo "Server configs: $count updated from $tag"
+}
+
 mkdir -p "$SERVER"
 JAVA="$(find_java8)"
 
@@ -287,6 +313,7 @@ else
     timed settings sync_game
     timed pack-lines sync_settings
     timed bans sync_bans
+    timed configs sync_live_configs
 fi
 
 # Running this script is agreeing to the Minecraft EULA: https://aka.ms/MinecraftEULA
