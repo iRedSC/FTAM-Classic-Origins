@@ -68,6 +68,8 @@ One jar is patched in place, by rewriting one string in its class files:
 
 `mods/client/InventoryTweaks-*.jar` stays client only too: on a server, its click packet runs `slotClick` straight from the network thread, skipping the server's own click checks. Without it on the server, sorting and refills go through vanilla clicks, which the server checks like any other.
 
+`mods/client/Schematica-*.jar` (with `LunatriusCore-*.jar`) stays client only too: on a server it would add commands that save the server's own world, base hiding never applied, into schematics. Sentry also locks Schematica's saving and printer to singleplayer, so players load schematics on the server but save them only in a world of their own.
+
 ## Settings
 
 `game/` holds the pack's settings: mod configs, MineTweaker `scripts/`, ContentTweaker `contentScripts/` and Flan's Mod content packs (`Flan/`: MPACK guns, GREYLIGHT armor and injectors). `play.cmd` and the server script copy each file in it over the game folder's copy every time they run, so edit them here, not in the instance or server. Files `game/` doesn't have, such as your own options, are left alone.
