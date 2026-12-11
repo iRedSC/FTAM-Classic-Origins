@@ -255,21 +255,24 @@ sync_bans() {
     echo "Bans: $(grep -c '"item"' "$SERVER/config/ItemBlacklist.json") items from banned-*.zs"
 }
 
-sync_live_configs() {
-    # The live server's own configs (market, crates, admin...) aren't in this public repo. forge-1.7.10-mods'
-    # ./release prod stages them on the server through LiveMcp, signed, in plugins/LiveMcp/staged/<release>/, laid out
-    # as the server folder, and names that release and the set's sha256 in live-configs.txt. Each file replaces the
-    # server's copy on every start, since the forge repo is where they're edited. A server without the set (any but
-    # live, or one LiveMcp couldn't stage to) keeps its own.
-    [ -f "$REPO/live-configs.txt" ] || return 0
-    local tag sum dir file count=0
+# live-configs.txt names the release whose server-only configs this server runs, and that set's sha256. The live
+# server's configs (market, crates, admin...) aren't in this public repo: forge-1.7.10-mods' ./release prod stages them
+# on the server through LiveMcp, signed, in plugins/LiveMcp/staged/<release>/, laid out as the server folder.
+# Prints the set's folder when this server takes configs from the pack and has that set; nothing for a server that
+# doesn't take them (no LiveMcp, or nothing named). Fails when it takes them and the set is missing or different.
+live_configs_set() {
+    [ -f "$REPO/live-configs.txt" ] && [ -d "$SERVER/plugins/LiveMcp" ] || return 0
+    local tag sum dir
     read -r tag sum < "$REPO/live-configs.txt"
     dir="$SERVER/plugins/LiveMcp/staged/$tag"
-    [ -d "$SERVER/plugins/LiveMcp" ] || return 0
-    if [ ! -f "$dir/.sha256" ] || [ "$(tr -d '[:space:]' < "$dir/.sha256")" != "$sum" ]; then
-        printf '\033[31m%s\033[0m\n' "Server configs: the set for $tag isn't staged on this server, so its configs stay as they are." >&2
-        return 0
-    fi
+    [ -f "$dir/.sha256" ] && [ "$(tr -d '[:space:]' < "$dir/.sha256")" = "$sum" ] || return 1
+    echo "$dir"
+}
+
+sync_live_configs() {
+    # Each file of the set replaces the server's copy on every start: the forge repo is where they're edited.
+    local dir="$1" file count=0
+    [ -n "$dir" ] || return 0
     while IFS= read -r -d '' file; do
         [ "$file" = .sha256 ] && continue
         cmp -s "$dir/$file" "$SERVER/$file" && continue
@@ -278,7 +281,7 @@ sync_live_configs() {
         printf '\033[36m  ~ %s\033[0m\n' "$file"
         count=$((count + 1))
     done < <(cd "$dir" && find . -type f -printf '%P\0')
-    echo "Server configs: $count updated from $tag"
+    echo "Server configs: $count updated from $(basename "$dir")"
 }
 
 mkdir -p "$SERVER"
@@ -304,16 +307,22 @@ if [ -n "$HELD" ] && [ "$HELD" != "$RELEASE" ]; then
     say "The hot fix held on $HELD ends: ${RELEASE:-this pack} replaces it."
     HELD=""
 fi
+# Configs and jars change together: new jars with the last release's configs could break a plugin, so a server that
+# takes its configs from the pack but lacks this release's set keeps everything as it is, as a hot fix would.
+CONFIGS=""
 if [ -n "$HELD" ]; then
     say "Hot fixed on $HELD: mods, plugins, configs and scripts stay as this server has them (pack-hotfix)."
     STEPS+="${STEPS:+, }sync skipped (hot fix)"
+elif ! CONFIGS="$(live_configs_set)"; then
+    printf '\033[31m%s\033[0m\n' "The configs live-configs.txt names aren't staged on this server, so mods, plugins, configs and scripts stay as they are. Rerun ./release prod in forge-1.7.10-mods." >&2
+    STEPS+="${STEPS:+, }sync skipped (configs not staged)"
 else
     timed mods sync_mods
     timed plugins sync_plugins
     timed settings sync_game
     timed pack-lines sync_settings
     timed bans sync_bans
-    timed configs sync_live_configs
+    timed configs sync_live_configs "$CONFIGS"
 fi
 
 # Running this script is agreeing to the Minecraft EULA: https://aka.ms/MinecraftEULA
