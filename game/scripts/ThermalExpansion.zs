@@ -40,3 +40,8 @@ mods.thermalexpansion.Smelter.addRecipe(800, <openmodularturrets:hardWallTierOne
 mods.thermalexpansion.Smelter.addRecipe(800, <openmodularturrets:hardWallTierTwo> * 32, <EnderIO:itemAlloyEndergy> * 5, <openmodularturrets:hardWallTierThree> * 32);
 mods.thermalexpansion.Smelter.addRecipe(800, <openmodularturrets:hardWallTierThree> * 32, <ExtraUtilities:decorativeBlock1:1> * 5, <openmodularturrets:hardWallTierFour> * 32);
 mods.thermalexpansion.Smelter.addRecipe(800, <openmodularturrets:hardWallTierFour> * 32, <minecraft:iron_ingot> * 5, <openmodularturrets:hardWallTierFive> * 32);
+
+// Hyper machines (Fixtures): 8 of TE's machine around a Superluminal Acceleration Card make one at 16x speed.
+// Any tier of TE machine counts; the hyper one comes out basic.
+recipes.addShaped(<fixtures:hyper_machine:1>, [[<ThermalExpansion:Machine:1>, <ThermalExpansion:Machine:1>, <ThermalExpansion:Machine:1>], [<ThermalExpansion:Machine:1>, <appliedenergistics2:item.ItemMultiMaterial:67>, <ThermalExpansion:Machine:1>], [<ThermalExpansion:Machine:1>, <ThermalExpansion:Machine:1>, <ThermalExpansion:Machine:1>]]);
+recipes.addShaped(<fixtures:hyper_machine:3>, [[<ThermalExpansion:Machine:3>, <ThermalExpansion:Machine:3>, <ThermalExpansion:Machine:3>], [<ThermalExpansion:Machine:3>, <appliedenergistics2:item.ItemMultiMaterial:67>, <ThermalExpansion:Machine:3>], [<ThermalExpansion:Machine:3>, <ThermalExpansion:Machine:3>, <ThermalExpansion:Machine:3>]]);
