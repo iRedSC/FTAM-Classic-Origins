@@ -1,7 +1,7 @@
-// MCHeli vehicles: one unarmed helicopter on MCHeli's own recipe (Fl 282), and one armed helicopter (MH-60G),
-// plane (F-4A) and ground vehicle (MIM-23 HAWK, as the pack has no tanks) on hard recipes built around parts that only
-// come from crates, supply drops and dungeon loot (GPU, Chemicals, Car Battery, chip, LCD display).
-// Everything else comes from crates.
+// MCHeli vehicles. The ones listed in crateOnly come only from crates. The MH-60G, F-4A and MIM-23 HAWK are on hard
+// recipes built around parts that only come from crates, supply drops and dungeon loot (GPU, Chemicals, Car Battery,
+// chip, LCD display). Every other vehicle, tanks included, keeps MCHeli's own recipe, in a crafting grid or at the
+// drafting table, which offers exactly what the grid can make.
 import minetweaker.item.IItemStack;
 
 val crateOnly = [
