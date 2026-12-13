@@ -60,3 +60,5 @@ mods.content.Item.registerItem("Logical Element", "logic_element", "logic_elemen
 mods.content.Item.registerItem("Blue Blaze Rod", "blue_blaze_rod", "blue_blaze_rod");
 mods.content.Item.registerItem("Regrahc", "regrahc", "regrahc");
 mods.content.Item.registerItem("Milk Dud", "milk_dud", "milk_dud");
+mods.content.Item.registerItem("Empty Crate", "empty_crate", "empty_crate");
+mods.content.Item.registerItem("Cocaine Crate", "cocaine_crate", "cocaine_crate");

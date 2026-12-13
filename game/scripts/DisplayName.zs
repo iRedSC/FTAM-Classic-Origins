@@ -47,3 +47,5 @@
 <contenttweaker:insulating_tape>.displayName = "§fInsulating Tape";
 <customnpcs:npcLightningSpell>.displayName = "§fSolidified Electricity";
 <EnderIO:blockReinforcedObsidian>.displayName = "§fWither Proof Reinforced Obsidian";
+<contenttweaker:empty_crate>.displayName = "Empty Crate";
+<contenttweaker:cocaine_crate>.displayName = "Crate of Cocaine";
