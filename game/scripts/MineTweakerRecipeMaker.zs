@@ -74,7 +74,6 @@ recipes.remove(<MineFactoryReloaded:machine.2:1>);
 recipes.remove(<ExtraUtilities:watering_can:3>);
 recipes.remove(<ExtraUtilities:drum:1>);
 recipes.remove(<ExtraUtilities:builderswand>);
-recipes.remove(<minecraft:tnt>);
 recipes.remove(<openmodularturrets:hardWallTierFour>);
 recipes.remove(<openmodularturrets:hardWallTierFive>);
 recipes.remove(<openmodularturrets:hardWallTierTwo>);
@@ -111,7 +110,6 @@ recipes.remove(<psychedelicraft:cigar>);
 recipes.remove(<psychedelicraft:cigarette>);
 recipes.remove(<psychedelicraft:riftJar>);
 recipes.remove(<minecraft:paper>);
-recipes.remove(<Mekanism:ObsidianTNT>);
 recipes.remove(<OpenBlocks:generic>);
 recipes.remove(<ThermalExpansion:material:516>);
 recipes.remove(<ThermalExpansion:material:517>);
@@ -131,7 +129,6 @@ recipes.removeShaped(<ExtraUtilities:angelBlock>, [[<openmodularturrets:hardWall
 
 // ================================================================================
 //#MARKER ADD SHAPED
-recipes.addShaped(<Mekanism:ObsidianTNT>, [[<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>], [<Mekanism:CompressedObsidian>, <minecraft:tnt>, <Mekanism:CompressedObsidian>], [<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>]]);
 recipes.addShaped(<Mekanism:Jetpack>, [[<contenttweaker:Chemicals>, <Mekanism:FactoryInstaller:3>, <contenttweaker:Chemicals>], [<Mekanism:MachineBlock:12>, <contenttweaker:CarBattery>, <Mekanism:MachineBlock:12>], [<Mekanism:MachineBlock2:13>, <Mekanism:MachineBlock2:12>, <Mekanism:MachineBlock2:13>]]);
 recipes.addShaped(<BigReactors:BRMetalBlock:4>, [[<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>], [<ore:blockEnderium>, <ore:itemNetherStar>, <ore:blockEnderium>], [<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>]]);
 recipes.addShaped(<contenttweaker:Military_Radio_on>, [[<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:lcd_display>, <appliedenergistics2:item.ItemMultiMaterial:48>], [<contenttweaker:chip>, <contenttweaker:Military_Radio>, <contenttweaker:chip>], [<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:logic_element>, <appliedenergistics2:item.ItemMultiMaterial:48>]]);
@@ -180,7 +177,7 @@ recipes.addShaped(<ExtraUtilities:bedrockiumIngot> * 9, [[<ExtraUtilities:block_
 recipes.addShaped(<ExtraUtilities:bedrockiumIngot>, [[<ore:compressedCobblestone4x>, <ore:compressedCobblestone5x>, <ore:compressedCobblestone4x>], [<ore:compressedCobblestone5x>, <ore:itemNetherStar>, <ore:compressedCobblestone5x>], [<ore:compressedCobblestone4x>, <ore:compressedCobblestone5x>, <ore:compressedCobblestone4x>]]);
 recipes.addShaped(<ExtraUtilities:watering_can:3>, [[null, <ae2fc:fluid_part:7>, <ore:ingotDarkSteel>], [<ore:ingotDarkSteel>, <ExtraUtilities:drum:1>, <ore:ingotDarkSteel>], [null, <ore:ingotDarkSteel>, null]]);
 recipes.addShaped(<ExtraUtilities:block_bedrockium>, [[<ExtraUtilities:bedrockiumIngot>, <ExtraUtilities:bedrockiumIngot>, <ExtraUtilities:bedrockiumIngot>], [<ExtraUtilities:bedrockiumIngot>, <appliedenergistics2:item.ItemMultiMaterial:47>, <ExtraUtilities:bedrockiumIngot>], [<ExtraUtilities:bedrockiumIngot>, <ExtraUtilities:bedrockiumIngot>, <ExtraUtilities:bedrockiumIngot>]]);
-recipes.addShaped(<minecraft:tnt> * 32, [[<contenttweaker:industrial_powder>, <ore:sand>, <contenttweaker:industrial_powder>], [<ore:sand>, <contenttweaker:insulating_tape>, <ore:sand>], [<contenttweaker:industrial_powder>, <ore:sand>, <contenttweaker:industrial_powder>]]);
+recipes.addShaped(<flansmod:rocketrpg>, [[<contenttweaker:industrial_powder>, <ore:sand>, <contenttweaker:industrial_powder>], [<ore:sand>, <contenttweaker:insulating_tape>, <ore:sand>], [<contenttweaker:industrial_powder>, <ore:sand>, <contenttweaker:industrial_powder>]]);
 recipes.addShaped(<ExtraUtilities:drum:1>, [[<ore:ingotDarkSteel>, <ore:ingotDarkSteel>, <ore:ingotDarkSteel>], [<ExtraUtilities:block_bedrockium>, <ExtraUtilities:drum>, <ExtraUtilities:block_bedrockium>], [<ExtraUtilities:block_bedrockium>, <ExtraUtilities:bedrockiumIngot>, <ExtraUtilities:block_bedrockium>]]);
 recipes.addShaped(<contenttweaker:bag> * 4, [[<ore:dustPlastic>, <ore:sheetPlastic>, <ore:dustPlastic>], [<ore:dustPlastic>, null, <MineFactoryReloaded:plastic.raw>], [<ore:dustPlastic>, <MineFactoryReloaded:plastic.raw>, <ore:dustPlastic>]]);
 recipes.addShaped(<MineFactoryReloaded:plastic.sheet>, [[<ore:dustPlastic>, <ore:dustPlastic>, <ore:dustPlastic>], [<ore:dustPlastic>, <ore:dustPlastic>, <ore:dustPlastic>], [<ore:dustPlastic>, <ore:dustPlastic>, <ore:dustPlastic>]]);
