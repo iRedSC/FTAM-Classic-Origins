@@ -112,6 +112,7 @@ recipes.remove(<psychedelicraft:cigarette>);
 recipes.remove(<psychedelicraft:riftJar>);
 recipes.remove(<minecraft:paper>);
 recipes.remove(<Mekanism:ObsidianTNT>);
+recipes.remove(<TConstruct:explosive.slime>);
 recipes.remove(<OpenBlocks:generic>);
 recipes.remove(<ThermalExpansion:material:516>);
 recipes.remove(<ThermalExpansion:material:517>);
@@ -132,6 +133,7 @@ recipes.removeShaped(<ExtraUtilities:angelBlock>, [[<openmodularturrets:hardWall
 // ================================================================================
 //#MARKER ADD SHAPED
 recipes.addShaped(<Mekanism:ObsidianTNT>, [[<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>], [<Mekanism:CompressedObsidian>, <minecraft:tnt>, <Mekanism:CompressedObsidian>], [<minecraft:tnt>, <Mekanism:CompressedObsidian>, <minecraft:tnt>]]);
+recipes.addShaped(<TConstruct:explosive.slime>, [[<minecraft:tnt>, <TConstruct:slime.gel:1>, <minecraft:tnt>], [<TConstruct:slime.gel:1>, <minecraft:tnt>, <TConstruct:slime.gel:1>], [<minecraft:tnt>, <TConstruct:slime.gel:1>, <minecraft:tnt>]]);
 recipes.addShaped(<Mekanism:Jetpack>, [[<contenttweaker:Chemicals>, <Mekanism:FactoryInstaller:3>, <contenttweaker:Chemicals>], [<Mekanism:MachineBlock:12>, <contenttweaker:CarBattery>, <Mekanism:MachineBlock:12>], [<Mekanism:MachineBlock2:13>, <Mekanism:MachineBlock2:12>, <Mekanism:MachineBlock2:13>]]);
 recipes.addShaped(<BigReactors:BRMetalBlock:4>, [[<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>], [<ore:blockEnderium>, <ore:itemNetherStar>, <ore:blockEnderium>], [<ore:blockBlutonium>, <contenttweaker:Chemicals>, <ore:blockBlutonium>]]);
 recipes.addShaped(<contenttweaker:Military_Radio_on>, [[<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:lcd_display>, <appliedenergistics2:item.ItemMultiMaterial:48>], [<contenttweaker:chip>, <contenttweaker:Military_Radio>, <contenttweaker:chip>], [<appliedenergistics2:item.ItemMultiMaterial:48>, <contenttweaker:logic_element>, <appliedenergistics2:item.ItemMultiMaterial:48>]]);
